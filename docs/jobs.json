@@ -1,7 +1,343 @@
 {
- "updated": "2026-12-04T01:18+00:00",
- "count": 569,
+ "updated": "2026-12-05T08:11+00:00",
+ "count": 589,
  "jobs": [
+  {
+   "title": "CA Fresher",
+   "company": "RECEX",
+   "location_raw": "Kolkata, West Bengal",
+   "url": "https://www.adzuna.in/details/5989812954?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Description: Job Summary We are looking for a dynamic and detail-oriented Chartered Accountant (CA) Fresher to join our Finance & Accounts team in the real estate sector. The candidate will be responsible for managing financial operations, accounting, taxation, statutory compliance, financial reporting, and supporting budgeting activities related to real estate projects. Key Responsibilities Assist in preparation and maintenance of financial statements, balance sheets, profit & loss account…",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "salary": "Rs 900,000 a year",
+   "type": "full time",
+   "category": "Accounting & Finance Jobs",
+   "id": "b2232f2e3002",
+   "role": "Operations & HR",
+   "city": "Kolkata",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Customer Service Representative (Freshers)",
+   "company": "Enormous Enterprise LLC",
+   "location_raw": "Jaipur, Rajasthan",
+   "url": "https://www.adzuna.in/details/5990430488?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Title: Customer Service Representative Location: Sanganer, Jaipur, Rajasthan Job Type: Full Time - Work from Office What you'll do: Build Strong relationship with existing customer and build new customer for the company. Be the voice of our client and deliver delightful experiences across chat, email, and calls. Resolve customer queries with speed, empathy, and a smile. Collaborate with logistics, tech, and design teams to ensure smooth operations Gather feedback that helps shape the future…",
+   "posted": "2026-12-05",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "Customer Services Jobs",
+   "id": "782c8dfe817d",
+   "role": "Support",
+   "city": "Jaipur",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "HR Recruiter - Freshers - 26-27",
+   "company": "Nalanda Academy of Science and Technical Education",
+   "location_raw": "Tadepalle, Guntur",
+   "url": "https://www.adzuna.in/details/5988184086?utm_medium=api&utm_source=80afbcb1",
+   "description": "Human Resources Recruiter Nalanda Educational Institutions Vijayawada, Andhra Pradesh, India (On-site) HR Recruiter – Nalanda Educational Institutions, Vijayawada Location: Vijayawada, Andhra Pradesh, India Employment Type: Full-time Industry: Education (Schools & Colleges) Experience Required: Minimum 5 years in Human Resources (Recruitment & Talent Acquisition) Preferred Qualification: MBA in HR or equivalent About Us Nalanda Educational Institutions is a renowned group of schools and college…",
+   "posted": "2026-12-03",
+   "source": "Adzuna",
+   "salary": "Rs 30,000 to Rs 2,500,000 a year",
+   "type": "full time",
+   "category": "HR & Recruitment Jobs",
+   "id": "ef54e6fc7e78",
+   "role": "Operations & HR",
+   "city": "Vijayawada",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Trainee Executive – Freshers - Human Resources (HR)",
+   "company": "Harmony United Psychiatric Care",
+   "location_raw": "Golconda, Hyderabad",
+   "url": "https://www.adzuna.in/details/5988927658?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Title: Internship Program – Human Resources (HR) Location: Hyderabad, Telangana Company: Harmony United Medsolutions Pvt. Ltd. About Us Harmony United Medsolutions Pvt. Ltd. (HUMS) is a dynamic and innovative organization dedicated to transforming the healthcare industry through world-class Revenue Cycle Management (RCM) services. With over 10 years of expertise, HUMS provides comprehensive medical billing, accounts receivable management, and healthcare support services to Harmony United Ps…",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "HR & Recruitment Jobs",
+   "id": "9ad9e29e21cd",
+   "role": "Operations & HR",
+   "city": "Hyderabad",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Sales & Business Development Executive - (Fresher/ Experienced )",
+   "company": "BoxUp Luxury gifting Private Limited",
+   "location_raw": "Richmond Town, Bangalore",
+   "url": "https://www.adzuna.in/details/5988184114?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Title: Business Development Executive Location: Bangalore Department: Sales and Business Development Job Overview: We are seeking a stylish and results-oriented Business Development Executive to join our luxury gifting company. The ideal candidate will have a keen understanding of fashion trends, a passion for luxury products, and a flair for sales. You will be responsible for expanding our client base by identifying and engaging high-end clients and corporations, presenting our exclusive g…",
+   "posted": "2026-12-03",
+   "source": "Adzuna",
+   "category": "Sales Jobs",
+   "id": "e7e9c5ea8c03",
+   "role": "Sales & Marketing",
+   "city": "Bangalore",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Digital Marketing Intern (On-Site Freshers / Final Year Students)",
+   "company": "Techfirst Software Solutions",
+   "location_raw": "Bangalore, Karnataka",
+   "url": "https://www.adzuna.in/details/5990430334?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Description About the Internship: TechFirst Software Solutions, a Bengaluru-based software product company and Meta Verified Tech Provider, is looking for an enthusiastic Digital Marketing Intern to join our growing team in Bengaluru. This is a hands-on, unpaid learning internship designed for graduate freshers and final-year students who want practical exposure to live B2B software marketing. Schedule & Work Mode: Work from Office/Hybrid Duration: 3 Months (extendable up to 6 months based …",
+   "posted": "2026-12-05",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "PR, Advertising & Marketing Jobs",
+   "id": "8ac9cf1c2233",
+   "role": "Sales & Marketing",
+   "city": "Bangalore",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Junior Analyst - India",
+   "company": "Cornerstone OnDemand",
+   "location_raw": "Pune, Maharashtra",
+   "url": "https://www.adzuna.in/land/ad/5985737593?se=0lx6gIPw8RGU6tOc0o34Tw&utm_medium=api&utm_source=80afbcb1&v=D3A6300C4AF5F234EF945A5C551F24C5D39DD9F2",
+   "description": "This job is with Cornerstone OnDemand, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Junior Finance Analyst (Intern) | Pune | EMEA Shift Cornerstone OnDemand is looking for Junior Finance Analyst (Intern). The position will be part of Global Shared Services team in Pune. Finance Intern (Junior Analyst) will primarily be responsible to record the transactions for Finance process e.g. Acc…",
+   "posted": "2026-12-02",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "Accounting & Finance Jobs",
+   "id": "df6c093343d7",
+   "role": "Other",
+   "city": "Pune",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Intern",
+   "company": "atkinsrealis",
+   "location_raw": "Bangalore, Karnataka",
+   "url": "https://www.adzuna.in/details/5990454834?utm_medium=api&utm_source=80afbcb1",
+   "description": "Overview The ICT Systems Intern will support the design, documentation, and coordination of ICT and ELV systems for building and infrastructure projects under the guidance of senior engineers. Your role Assist in the preparation of ICT system designs and drawings. Support the development of layouts for structured cabling, LAN/WAN, Wi‑Fi, telephony, CCTV, Access Control, PA/BGM, SMATV, and related ELV systems. Review vendor submissions and technical documentation. Prepare equipment schedules, ca…",
+   "posted": "2026-12-05",
+   "source": "Adzuna",
+   "category": "Engineering Jobs",
+   "id": "bbad38740233",
+   "role": "Other",
+   "city": "Bangalore",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Intern",
+   "company": "Universal Sompo General Insurance",
+   "location_raw": "Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5989784760?utm_medium=api&utm_source=80afbcb1",
+   "description": "Description To assist Work related to HRBP Responsibilities To assist Work related to HRBP Qualifications Any Graduate",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "category": "Trade & Construction Jobs",
+   "id": "c3e4dfef797a",
+   "role": "Operations & HR",
+   "city": "Other",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Intern",
+   "company": "Novozymes South Asia",
+   "location_raw": "Bangalore, Karnataka",
+   "url": "https://www.adzuna.in/details/5989801664?utm_medium=api&utm_source=80afbcb1",
+   "description": "Responsibilities: The candidate is required to work in a lab involved in enzyme application in biofuels. The candidate is expected to work under the direction of senior staff, carry out experimental work involving established methods to meet specific team/project goals and maintain accurate up-to-date records of all work performed. The candidate must ensure that all work is performed in accordance with the quality and safety guidelines in the department. Education Requirement: Graduate or Post …",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "Manufacturing Jobs",
+   "id": "d5162bb6eecf",
+   "role": "Data",
+   "city": "Bangalore",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Digital Marketing Intern (Internship)",
+   "company": "CLIRNET",
+   "location_raw": "Kolkata, West Bengal",
+   "url": "https://www.adzuna.in/details/5963439739?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Description – Marketing Intern Experience: Fresher / 0– 6 Months Internship Tenure: 3 Months Key Responsibilities: Assist in planning and executing digital marketing campaigns. Coordinate WhatsApp, SMS, and email campaigns. Support marketing content creation, promotional activities, and campaign planning. Conduct market research and competitor analysis. Track campaign performance and prepare MIS reports. Coordinate with internal teams for campaign execution. Required Skills: Graduate in Mar…",
+   "posted": "2026-11-12",
+   "source": "Adzuna",
+   "category": "PR, Advertising & Marketing Jobs",
+   "id": "d26e293546af",
+   "role": "Sales & Marketing",
+   "city": "Kolkata",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "QA Intern",
+   "company": "Blue Machines AI",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5989516605?utm_medium=api&utm_source=80afbcb1",
+   "description": "About the role As a QA Intern, you'll join our Quality Engineering team and test both the AI agents and the platform used to build and run them. You'll work alongside senior QA engineers and developers, and the bugs you find will ship as real fixes to production systems. This is not a role where you run someone else's checklist. You'll be expected to think about how things can break and go looking for it. Requirements What you'll do Test AI agents end to end. Make test calls and chats with our …",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "IT Jobs",
+   "id": "3cf5e0ce7507",
+   "role": "QA & Automation",
+   "city": "Other",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Technician Apprentice",
+   "company": "Wabtec",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5988869402?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Description Role Summary/Purpose : Intern will go through Advanced Training with assessment to gain skills related core engineering disciplines. Essential Responsibilities : Work as Intern / Co-op understanding the engineering skills through applicability in the manufacturing process of high haul diesel locomotive Qualifications/Requirements : • Successfully completion of Diploma in Engineering from Government Diploma Engineering or Government recognized Diploma Engineering College with str…",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "category": "Engineering Jobs",
+   "id": "32d0ffa44267",
+   "role": "Other",
+   "city": "Other",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "SEO Intern",
+   "company": "Nine Hertz India Pvt Ltd",
+   "location_raw": "Jaipur, Rajasthan",
+   "url": "https://www.adzuna.in/details/5989014468?utm_medium=api&utm_source=80afbcb1",
+   "description": "About the Role We are looking for an enthusiastic and detail-oriented SEO Intern who is eager to learn and grow in the field of Search Engine Optimization. The candidate will work closely with the Digital Marketing team to improve website visibility, increase organic traffic, and support SEO campaigns through keyword research, content optimization, link building, and performance tracking. Key Responsibilities Perform keyword research to identify relevant keywords and search opportunities. Assis…",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "salary": "Rs 100,000 to Rs 300,000 a year",
+   "type": "part time",
+   "category": "IT Jobs",
+   "id": "2068d8f3dd64",
+   "role": "Sales & Marketing",
+   "city": "Jaipur",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "HR Intern",
+   "company": "HOWL Digital",
+   "location_raw": "Mumbai, Maharashtra",
+   "url": "https://www.adzuna.in/details/5990448245?utm_medium=api&utm_source=80afbcb1",
+   "description": "First things first – what is HOWL? No, we're not just another agency, and yes, you've probably heard that from every other agency. That being said, what drives us is simple – the need to create. Create teams, create processes, and in turn create our very own brands and products. We're looking for an HR Intern to support the day-to-day functioning of our HR team, with a focus on employee engagement, events, activities and HR operations. The role will involve: Coordinating employee engagement act…",
+   "posted": "2026-12-05",
+   "source": "Adzuna",
+   "salary": "Rs 100,000 to Rs 200,000 a year",
+   "type": "part time",
+   "category": "HR & Recruitment Jobs",
+   "id": "141949005512",
+   "role": "Operations & HR",
+   "city": "Mumbai",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "HubSpot Intern",
+   "company": "Artmac Soft LLC",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5989905461?utm_medium=api&utm_source=80afbcb1",
+   "description": "Who we are Artmac Soft is a technology consulting and service-oriented IT company dedicated to providing innovative technology solutions and services to customers. Job Description: Job Title : HubSpot Intern Job Type : Full-Time Experience : 0-1 years Location : Hyderabad, Telangana (On-Site) Responsibilities: Assist in managing and maintaining contact, company, and deal records in HubSpot CRM. Support lead generation, lead tracking, and prospect management activities. Update, organize, and mai…",
+   "posted": "2026-12-05",
+   "source": "Adzuna",
+   "category": "PR, Advertising & Marketing Jobs",
+   "id": "4f474e73ba26",
+   "role": "Sales & Marketing",
+   "city": "Hyderabad",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Operations Intern",
+   "company": "Weekday AI",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5989989951?utm_medium=api&utm_source=80afbcb1",
+   "description": "' Experience: 0 yrs Location: Bengaluru As an Operations Intern, you will support day-to-day operations involving robotics, automation, and technical workflows in Bengaluru. You will work with cross-functional teams to help keep systems, processes, and equipment organized, reliable, and efficient. The role offers hands-on exposure to operational procedures, workflow documentation, and basic troubleshooting in a technology-focused environment. You’ll help identify opportunities to improv…",
+   "posted": "2026-12-05",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "IT Jobs",
+   "id": "6abe6a669313",
+   "role": "Operations & HR",
+   "city": "Bangalore",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Intern – DPEx",
+   "company": "Campus Referral",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5990296039?utm_medium=api&utm_source=80afbcb1",
+   "description": "Job Description Key Responsibilities Data & Analytics Support Assist in collecting, cleaning, and formatting datasets for analysis. Support creation of dashboards and visualizations under guidance (Power BI / Looker). Help build or modify basic SQL queries for reporting and validation purposes. Conduct exploratory data checks to ensure accuracy and completeness. Cloud & Platform Assistance Help maintain documentation for analytics pipelines and data sources. Product Testing & Validation Perform…",
+   "posted": "2026-12-05",
+   "source": "Adzuna",
+   "category": "IT Jobs",
+   "id": "d055c053fdde",
+   "role": "Data",
+   "city": "Other",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Graduate Engineer - BIM",
+   "company": "Axium Global",
+   "location_raw": "Chakala Midc, Mumbai",
+   "url": "https://www.adzuna.in/details/5989444864?utm_medium=api&utm_source=80afbcb1",
+   "description": "This position involves working within the MEP Team at Axium Global’s Delivery Centre in Andheri, Mumbai. The candidate will be responsible for preparing detailed electrical drawings and layouts for international projects, working alongside experienced engineers and design professionals and collaborating with leading MEP consulting firms from the UK, USA, Australia and UAE. Key Roles and Responsibilities: Assist in creating and modifying 3D electrical BIM models using Autodesk Revit. Support the…",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "category": "Graduate Jobs",
+   "id": "df88903ad8f1",
+   "role": "Design",
+   "city": "Mumbai",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Cloud Support Analyst",
+   "company": "verito",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5989813787?utm_medium=api&utm_source=80afbcb1",
+   "description": "1. Position Overview Verito is seeking a Junior Cloud Support Engineer (L1) to be a first point of contact for clients of VeritSpace, Verito's cloud-hosted desktop environment for accounting and tax firms, as part of its 24/7 Cloud Support team as the company scales past 1,000 client firms. The incumbent answers calls and tickets, resolves common hosting and application issues by following established procedures, and escalates what they cannot close to L2 engineers. The role works under the dir…",
+   "posted": "2026-12-04",
+   "source": "Adzuna",
+   "type": "full time",
+   "category": "IT Jobs",
+   "id": "9294ac622ed4",
+   "role": "Cloud",
+   "city": "Other",
+   "by": "llm",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
   {
    "title": "Fresher",
    "company": "Artech Infosystems Private Limited",
@@ -16,7 +352,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fresher,Brand Promoter",
@@ -32,7 +368,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Sales & Business Development Executive - (Fresher/ Experienced )",
@@ -49,7 +385,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -82,7 +418,7 @@
    "city": "Gurgaon",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Apprentices",
@@ -99,7 +435,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -116,15 +452,15 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Sales Intern",
    "company": "Versatile.club",
    "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5987232854?utm_medium=api&utm_source=80afbcb1",
+   "url": "https://www.adzuna.in/details/5990447987?utm_medium=api&utm_source=80afbcb1",
    "description": "Sales Intern | Employer Of Record | Fully remote Vertical: Employer Of Record Location: Fully remote Shift: 6 PM to 2 AM IST Duration: 3 to 6 months, with a full-time path About Versatile Club Versatile Club is an India-native recruitment and Employer Of Record company based in Bengaluru. Global companies hire in India without setting up an entity: we employ their India team on our own Indian entity and handle the contracts, payroll and compliance. Our clients are mostly US, UK, Australian and …",
-   "posted": "2026-12-03",
+   "posted": "2026-12-05",
    "source": "Adzuna",
    "salary": "Rs 100,000 to Rs 200,000 a year",
    "type": "part time",
@@ -134,7 +470,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "AI Intern",
@@ -150,7 +486,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Model Based SW - Unit Testing (SW) Engineer",
@@ -167,7 +503,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Trainee - Recruitment Coordinator",
@@ -184,7 +520,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Deployment Strategist I",
@@ -199,7 +535,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Chemical Engineer Freshers",
@@ -217,7 +553,7 @@
    "city": "Jaipur",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fresher Dermatologist consultant",
@@ -252,7 +588,7 @@
    "city": "Delhi",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "International Sales Process(Voice) - Fresher and Experienced both apply",
@@ -268,7 +604,7 @@
    "city": "Kolkata",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Asset & Wealth Management - Ayco WSS - Analyst : CA Fresher - Bengaluru",
@@ -284,7 +620,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Human Resources Intern",
@@ -318,7 +654,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -334,7 +670,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "intern",
@@ -368,15 +704,15 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Finance Intern",
    "company": "Fruitbowl Digital",
    "location_raw": "Mumbai, Maharashtra",
-   "url": "https://www.adzuna.in/details/5985679694?utm_medium=api&utm_source=80afbcb1",
+   "url": "https://www.adzuna.in/details/5990448262?utm_medium=api&utm_source=80afbcb1",
    "description": "Finance Intern Location: Mumbai Stipend: ₹15,000 per month Duration: 4 Months What you'll be doing: We're looking for a Finance Intern who likes numbers, has an eye for detail, and gets a little satisfaction when a reconciliation finally tallies to the last rupee. You'll work closely with our finance team on the day-to-day accounting and finance operations that keep the business running smoothly. It's a hands-on role where you'll learn how things actually work behind the books. Your day-to-day …",
-   "posted": "2026-12-02",
+   "posted": "2026-12-05",
    "source": "Adzuna",
    "salary": "Rs 180,000 a year",
    "type": "part time",
@@ -386,7 +722,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "DET Intern",
@@ -403,7 +739,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Tech Intern",
@@ -420,7 +756,7 @@
    "city": "Jaipur",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "HR Apprentice",
@@ -437,7 +773,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "HR Apprentice",
@@ -486,7 +822,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Probationary Officer Program – Banking & Sales",
@@ -502,7 +838,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Hiring || Sales & Marketing Head",
@@ -519,7 +855,7 @@
    "city": "Ahmedabad",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Junior Developer (SalesForce Marketing Cloud)",
@@ -536,7 +872,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "QA Trainee (EOV-ENGG-1126-01)",
@@ -552,7 +888,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Market Specialist",
@@ -585,7 +921,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Talent Acquisition Intern - Noida",
@@ -602,7 +938,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Java Fresher Mail",
@@ -687,7 +1023,7 @@
    "city": "Navi Mumbai",
    "by": "llm",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "AI Intern",
@@ -703,7 +1039,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Legal Intern",
@@ -721,7 +1057,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern- Programme",
@@ -737,7 +1073,7 @@
    "city": "Jaipur",
    "by": "llm",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Business Development - Marketing",
@@ -754,7 +1090,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Marketing & Business Development Intern – BoostraAI - CI",
@@ -787,7 +1123,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "ITI Fresher / Male - HPS/2023/603",
@@ -805,7 +1141,7 @@
    "city": "Dadra and Nagar Haveli",
    "by": "llm",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -822,15 +1158,15 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Apprentice",
    "company": "atkinsrealis",
    "location_raw": "Gurgaon, Haryana",
-   "url": "https://www.adzuna.in/details/5983007084?utm_medium=api&utm_source=80afbcb1",
-   "description": "Overview Apprentice is an entry-level position for Bachelor'S or Master's (preferable) degree graduates in Civil/Structural Engineering. The role focuses on developing technical competence, gaining practical project experience, and building familiarity with engineering standards, business processes, and project delivery under the guidance of experienced engineers. Your role Assist in the delivery of engineering projects, including calculations, designs, drawings, and technical reports. Develop …",
-   "posted": "2026-11-30",
+   "url": "https://www.adzuna.in/details/5989023602?utm_medium=api&utm_source=80afbcb1",
+   "description": "Overview We currently have an opportunity for Interns to support multi-disciplinary projects from India. The intern will work as part of a skilled team of designers and engineers, supporting the delivery of professional design services to our clients. This internship offers valuable exposure to real-world infrastructure projects and an opportunity to gain international consultancy experience with a world-renowned organization. Your role The Apprenticeship program is for a duration of 6 months. …",
+   "posted": "2026-12-04",
    "source": "Adzuna",
    "category": "Engineering Jobs",
    "id": "575b1a5d5de3",
@@ -838,7 +1174,7 @@
    "city": "Gurgaon",
    "by": "llm",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Field Engineer II",
@@ -872,7 +1208,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Appointment Setter",
@@ -905,7 +1241,7 @@
    "city": "Mehsana",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "CA Fresher( taxation)",
@@ -923,7 +1259,7 @@
    "city": "Ahmedabad",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "CA Fresher (Audit)",
@@ -941,7 +1277,7 @@
    "city": "Ahmedabad",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Btech Freshers_2025-2026_Remote",
@@ -959,7 +1295,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Analyst - Chartered Accountant (CA) Fresher",
@@ -977,7 +1313,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Urgent Job Opening For Mechanical Engineer - Fresher",
@@ -995,7 +1331,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fund Accountant - CA Fresher Chennai",
@@ -1012,7 +1348,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "IT Recruiter Freshers & Experienced, Immediate Joiners",
@@ -1062,7 +1398,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern - Purchase",
@@ -1114,7 +1450,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Chemist - Fresher",
@@ -1149,7 +1485,7 @@
    "city": "Ahmedabad",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Generative AI Engineer - Freshers 2026/27 (Computer Science or AI Only)",
@@ -1165,7 +1501,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Generative AI Engineer - Freshers 2026/27 (Computer Science or AI Only)",
@@ -1182,7 +1518,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Full Stack Developer",
@@ -1282,7 +1618,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern(Apprentice-12 Months)",
@@ -1298,7 +1634,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Android Intern",
@@ -1485,7 +1821,7 @@
    "city": "Delhi",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "GET - Sustainability",
@@ -1502,7 +1838,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Employee Referral Requisition-Adani Energy Roles",
@@ -1518,7 +1854,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Content - Intern",
@@ -1533,7 +1869,7 @@
    "city": "Bengaluru",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Engineer (UI) - Winter Intern",
@@ -1548,7 +1884,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "DGM-Legal Contracts",
@@ -1565,7 +1901,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Talent  Acquisition Internship",
@@ -1582,7 +1918,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "BDE (FRESHER)",
@@ -1618,7 +1954,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Hiring Freshers for Field Sales",
@@ -1635,15 +1971,15 @@
    "city": "Chandigarh",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Social Media Executive (Fresher)",
    "company": "Careerbloc",
    "location_raw": "New Delhi, Delhi",
-   "url": "https://www.adzuna.in/details/5987232983?utm_medium=api&utm_source=80afbcb1",
+   "url": "https://www.adzuna.in/details/5990448093?utm_medium=api&utm_source=80afbcb1",
    "description": "About the Opportunity A fast-growing talent acceleration and career enablement platform in India, we empower job seekers and professionals with real-world learning, career coaching, and employer connections. Our social media channels are central to our brand growth, community engagement, and student acquisition—making this role a critical driver of our digital presence and impact. Role & Responsibilities Create, schedule, and publish engaging content across Instagram, LinkedIn, Facebook, and Yo…",
-   "posted": "2026-12-03",
+   "posted": "2026-12-05",
    "source": "Adzuna",
    "salary": "Rs 180,000 to Rs 300,000 a year",
    "type": "full time",
@@ -1653,7 +1989,7 @@
    "city": "New Delhi",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Occupational Therapist (OT) – Fresher / Intern",
@@ -1670,7 +2006,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Management Trainee (Freshers) - RCM US Healthcare",
@@ -1687,7 +2023,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Executive – Events & Business Development (Freshers Can Apply)",
@@ -1704,7 +2040,7 @@
    "city": "New Delhi",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -1756,7 +2092,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Internship",
@@ -1773,7 +2109,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -1790,7 +2126,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "HR Intern",
@@ -1825,7 +2161,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern-1",
@@ -1874,7 +2210,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Business Analyst Intern",
@@ -1890,7 +2226,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": ".Net Developer II",
@@ -1908,7 +2244,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Junior Cloud Engineer L1",
@@ -1940,7 +2276,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Specialist, Support (3 month contract, Gurgaon-based)",
@@ -2024,7 +2360,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Associate Pharmacovigilance - Freshers",
@@ -2042,7 +2378,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Field Sales Trainee- Freshers",
@@ -2059,7 +2395,7 @@
    "city": "Delhi",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Business Development Trainee- Freshers",
@@ -2076,7 +2412,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Hiring Field Sales - Freshers",
@@ -2093,7 +2429,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "JR executive - Production (FRESHER)",
@@ -2111,7 +2447,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Clinical Research Associate - Freshers Only",
@@ -2129,7 +2465,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Management Trainee (Freshers) - RCM US Healthcare",
@@ -2146,7 +2482,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Field Sales Executive – Freshers/Experienced || Mumbai",
@@ -2180,7 +2516,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Internship",
@@ -2197,7 +2533,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -2237,17 +2573,18 @@
    "title": "Intern",
    "company": "Cornerstone OnDemand",
    "location_raw": "Pune, Maharashtra",
-   "url": "https://www.adzuna.in/details/5978651750?utm_medium=api&utm_source=80afbcb1",
-   "description": "We're looking for a Intern This role is Office Based, Pune Office People Technology Intern As a People Technology Intern, you will join our People Technology and Operations team to help support and improve the HR technology that enables our employees and People team to do their best work. This is a hands-on, entry-level opportunity to learn, contribute and grow a career in people technology. This role sits at the intersection of people, process, operations, and technology. You will provide day-…",
-   "posted": "2026-11-25",
+   "url": "https://www.adzuna.in/land/ad/5985737551?se=0lx6gIPw8RGU6tOc0o34Tw&utm_medium=api&utm_source=80afbcb1&v=F0F745FE033C0FC42531F725465C0B4F54092CE5",
+   "description": "This job is with Cornerstone OnDemand, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. People Technology Intern As a People Technology Intern, you will join our People Technology and Operations team to help support and improve the HR technology that enables our employees and People team to do their best work. This is a hands-on, entry-level opportunity to learn, contribute and grow a care…",
+   "posted": "2026-12-02",
    "source": "Adzuna",
+   "type": "full time",
    "category": "HR & Recruitment Jobs",
    "id": "279fad3c9d63",
    "role": "Operations & HR",
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -2297,7 +2634,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "SEO Intern",
@@ -2315,7 +2652,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Sales Intern",
@@ -2384,7 +2721,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Engineer Trainee - Controls",
@@ -2435,7 +2772,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Junior Analyst, Risk Management",
@@ -2450,7 +2787,7 @@
    "city": "Bengaluru",
    "by": "llm",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Talent Acquisition Intern- Product  hiring",
@@ -2466,7 +2803,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Deployment Strategist I (DS-1)",
@@ -2496,7 +2833,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Learning Experience Design Intern",
@@ -2513,7 +2850,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Deployment Strategist I (DS-1)",
@@ -2577,7 +2914,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "HR Intern",
@@ -2594,7 +2931,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "SEO Intern",
@@ -2612,7 +2949,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "EbizON || Digital Marketing || Fresher || Noida",
@@ -2629,7 +2966,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Chemical Sales & Marketing Executive",
@@ -2664,7 +3001,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Junior Technical Applications Engineer",
@@ -2681,7 +3018,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "1099 Bilingual NP/PA - Virtual Urgent Care",
@@ -2729,7 +3066,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Developer Hyderabad Freshers",
@@ -2745,7 +3082,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Trainee Accounts Executive – Freshers – Accounts Department",
@@ -2779,7 +3116,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Trainee Executive – Freshers– US Healthcare Voice Process",
@@ -2796,7 +3133,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Trainee Executive – Freshers – Customer Support Intern – Voice Process",
@@ -2814,7 +3151,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -2831,7 +3168,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -2865,7 +3202,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Founder's Office Intern (Internship  PPO)",
@@ -2882,7 +3219,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Product Success Intern (Internship  PPO)",
@@ -2899,7 +3236,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Marketing Intern",
@@ -2916,7 +3253,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Apprentice, Technology",
@@ -2983,7 +3320,7 @@
    "city": "Tiruppur",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Field Sales Executive – Freshers/Experienced || Chhattisgarh",
@@ -3000,7 +3337,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Trainee Accounts Executive – Freshers – Accounts Department",
@@ -3034,7 +3371,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Executive - CA Freshers - Direct Tax - Pune",
@@ -3051,7 +3388,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Trainee Executive – Freshers– US Healthcare Voice Process",
@@ -3067,7 +3404,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Trainee Executive – Freshers – Customer Support Intern – Voice Process",
@@ -3084,7 +3421,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Apprentice",
@@ -3152,7 +3489,7 @@
    "city": "Navi Mumbai",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Design Intern",
@@ -3188,7 +3525,7 @@
    "city": "Indore",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "QA Intern",
@@ -3222,7 +3559,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Technical Internship",
@@ -3413,7 +3750,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fresher Radiation Oncologist",
@@ -3431,7 +3768,7 @@
    "city": "Amethi",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "SAP - ABAP Fresher",
@@ -3484,7 +3821,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Customer Sales Executive – Travel Sales (Ahmedabad) | Freshers Welcome",
@@ -3502,7 +3839,7 @@
    "city": "Ahmedabad",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Hindi Customer Support",
@@ -3568,7 +3905,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -3618,7 +3955,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "EIC Intern",
@@ -3669,7 +4006,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
@@ -3737,7 +4074,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "HR Executive (Fresher)",
@@ -3754,7 +4091,7 @@
    "city": "Ahmedabad",
    "by": "llm",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "AR Caller - International Voice (Fresher only)",
@@ -3770,7 +4107,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "International Voice Process",
@@ -4102,7 +4439,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "WordPress Intern",
@@ -4119,7 +4456,7 @@
    "city": "Jaipur",
    "by": "llm",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Finance Intern",
@@ -4184,22 +4521,22 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Legal Entity Controller",
    "company": "stripe",
    "location_raw": "Bangalore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8364864",
-   "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team We’re building our Accounting Operations team in Bangalore Finance and are looking for someone to help our entity accounting operations scale. What you’ll do You’ll own controllership for assigned legal entities, from financial close and statutory reporting to internal controls and regulatory filings. You’ll partner with finance and business teams, manage external auditors and advisors, and improve the processes and systems that support entity accounting. Responsibilities Own end-to-end controllership for assigned legal entities, including financial close, statutory reporting, audit readiness, and regulatory filings. Prepare and sign off on statutory financial statements, and coordinate their adoption with local boards, directors, management, and external advisors Manage external auditors and local service providers: agree on scope, manage timelines, resolve findings, and maintain high-quality documentation. Serve as the subject-matter expert for entity reporting requests, internal and external audits, regulatory inquiries, and management escalations Oversee monthly, quarterly, and year-end close, including complex journal entries, reconciliations, technical accounting assessments, variance analysis, and executive reporting packages. Apply judgment under US generally accepted accounting principles (US GAAP), International Financial Reporting Standards (IFRS), and local accounting standards, escalating questions to central technical accounting teams with clear recommendations when needed Design, implement, and maintain entity-level accounting policies and internal controls. Own Sarbanes-Oxley (SOX) and other internal control compliance and remediation, where applicable Act as the primary partner to Tax, Treasury, Legal, Financial Planning and Analysis, and regional finance teams on transactions and policy changes affecting entity accounting, tax, and regulatory outcomes Identify, prioritize, and deliver process improvements and automation that materially improve accounting accuracy, speed, or scalability, including robotic process automation, enterprise resource planning system configuration, reporting pipelines, templates, and tools Coach and mentor junior accounting teammates, and lead cross-functional projects and working groups to improve how teams operate Who you are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. ",
-   "posted": "2026-11-30",
+   "url": "https://stripe.com/jobs/search?gh_jid=6209187",
+   "description": "Legal Entity Controller (Bangalore) About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. To further this important mission, we're building our Accounting team in Bangalore Finance and are looking for someone to help us scale for the future in a fast-paced environment. Responsibilities End-to-end controllership for assigned legal entity(ies), including financial close, statutory reporting, audit readiness, regulatory filings, and adoption with the board or local management Preparation and sign-off of statutory financial statements and coordination of statutory adoption processes with local boards and directors and external advisors Manage external auditors and local service providers, setting scope, driving timelines, resolving findings, and maintaining high-quality documentation for audits, reviews, and regulatory inspections Oversee monthly, quarterly, and year-end close, leading complex journal entries, reconciliations, technical accounting assessments, variance analysis, and executive reporting packages Lead the design, implementation, and maintenance of entity-level accounting policies and internal control frameworks, and own SOX and internal control compliance and remediation where applicable Serve as the primary business partner to Tax, Treasury, Legal, FP&A, and regional finance teams on transactions and policy changes that affect the entity's accounting, tax, and regulatory outcomes Identify, prioritize, and deliver process improvements and automation initiatives that materially increase accuracy, speed, or scalability of entity accounting (RPA, ERP configuration, reporting pipelines, templates, or tooling) Resolve technical accounting questions and apply US GAAP, IFRS, and local GAAP judgment — escalate to central technical accounting teams when needed with well-formed recommendations Provide coaching and mentorship to more junior accounting teammates, and lead cross-functional projects and working groups to improve operating models Act as a subject-matter expert for entity-level reporting requests, internal and external audits, regulatory inquiries, and management escalations Qualifications Professional accountancy qualification (CA, ACA, ACCA, CIMA, or equivalent) with 9+ years of progressive accounting experience, including significant controllership exposure Deep hands-on experience with monthly and year-end close, statutory financial statement preparation, external audits, regulatory filings, and variance analysis Strong working knowledge of US GAAP and IFRS, and experience applying lo",
+   "posted": "2026-11-19",
    "source": "Greenhouse",
    "id": "bb0b104cfe50",
    "role": "Operations & HR",
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "SDC Recruiter",
@@ -4214,7 +4551,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Engineer, Intern",
@@ -4244,7 +4581,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "University Recruiter (Fixed Term)",
@@ -4319,7 +4656,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Insider Risk Security Engineer",
@@ -4334,7 +4671,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Business Analyst - NPI Operations",
@@ -4379,7 +4716,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Payroll Industrial Trainee",
@@ -4409,7 +4746,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Engineer (CPD) - Winter Intern",
@@ -4439,7 +4776,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Account Development Representative - Canada",
@@ -4454,7 +4791,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Support Specialist, R1",
@@ -4469,7 +4806,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "AI Researcher Intern",
@@ -4484,7 +4821,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Customer Experience Engineer, L1",
@@ -4514,7 +4851,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Agent Developer Test III",
@@ -4529,7 +4866,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Analyst – Strategic Alliances",
@@ -4544,7 +4881,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Deal Desk Analyst",
@@ -4559,7 +4896,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Forward Deployed Engineer II",
@@ -4574,7 +4911,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Python SDE-III",
@@ -4589,7 +4926,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Development Engineer - IV",
@@ -4604,7 +4941,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Engineer",
@@ -4619,7 +4956,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Associate - Motor Insurance",
@@ -4636,7 +4973,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "CST - Associate - Bill Payments CST",
@@ -4653,7 +4990,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "CST - Associate - Social CST",
@@ -4670,7 +5007,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Field Facilitator - Digital & Financial Literacy - 6 months Contractual",
@@ -4687,7 +5024,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern - Talent Acquisition",
@@ -4704,7 +5041,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern- HR Onboarding",
@@ -4789,7 +5126,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Process Trainer - TL - Lending",
@@ -4806,7 +5143,7 @@
    "city": "Vijayawada",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Process Trainer - TL - Lending",
@@ -4823,7 +5160,7 @@
    "city": "Ahmedabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Process Trainer - TL - Lending",
@@ -4840,7 +5177,7 @@
    "city": "Kochi",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Talent Acquisition Intern",
@@ -4857,7 +5194,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Talent Acquisition Intern - Bangalore",
@@ -4874,7 +5211,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Talent Acquisition Intern - IT Recruitment",
@@ -4891,7 +5228,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Talent Acquisition Specialist - Business Hiring (Non-Tech)",
@@ -4908,7 +5245,7 @@
    "city": "Gurugram",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Treasury & Capital Markets - Paytm Money",
@@ -4925,7 +5262,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Engineer, Full Stack (People Innovation Labs)",
@@ -4940,7 +5277,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "SALES & APPLICATION ENGINEER- Fresher",
@@ -4957,7 +5294,7 @@
    "city": "Kolkata",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Innovation & Automation",
@@ -5009,7 +5346,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Program Intern",
@@ -5025,7 +5362,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "WordPress Intern",
@@ -5043,7 +5380,7 @@
    "city": "Jaipur",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "PPC Intern",
@@ -5109,7 +5446,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Development Engineer III",
@@ -5144,7 +5481,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Inside Sales Contractor",
@@ -5162,7 +5499,7 @@
    "city": "Remote",
    "by": "llm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Strategy & Operations Coach APAC",
@@ -5216,13 +5553,13 @@
    "location_raw": "Paris, France",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002",
    "description": "AI Engineer - FDE (Forward Deployed Engineer) Req ID: CSQ427R334 We welcome remote applicants located near our offices. Preferred locations: Paris, France. Remote location for candidates to be based in the France region only (not remote from any other country) Mission The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly. Reporting to: Senior Manager - AI FDE, EMEA The impact you will have: Develop cutting-edge GenAI solutions, incorporating the latest techniques from Databricks AI research to solve customer problems Own production rollouts of consumer and internally facing GenAI applications Serve as a trusted technical advisor to customers across a variety of domains Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap What we look for: Min 4 years' experience Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy Expertise in deploying production-grade GenAI applications, including evaluation and optimisations Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc. Experience building production-grade machine learning deployments on AWS, Azure, or GCP Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike Passion for collaboration, life-long learning, and driving business value through AI [Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets Willing to travel once every 4-8 weeks to see customers (as needed) About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered",
-   "posted": "2026-12-01",
+   "posted": "2026-12-04",
    "source": "Greenhouse",
    "id": "a9c98e9ca977",
    "role": "ML & AI",
    "city": "Paris",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "AI Forward Deployed Engineer - Germany",
@@ -5230,13 +5567,13 @@
    "location_raw": "Munich, Germany",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002",
    "description": "AI Engineer - FDE (Forward Deployed Engineer) Req ID: CSQ427R334 We welcome remote applicants located near our offices. Preferred locations: Munich, Berlin, Frankfurt, Germany. Remote location for candidates to be based in the Germany region only (not remote from any other country) Mission The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly. Reporting to: Senior Manager - AI FDE, EMEA The impact you will have: Develop cutting-edge GenAI solutions, incorporating the latest techniques from Databricks AI research to solve customer problems Own production rollouts of consumer and internally facing GenAI applications Serve as a trusted technical advisor to customers across a variety of domains Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap What we look for: Min 4 years' experience Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy Expertise in deploying production-grade GenAI applications, including evaluation and optimisations Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc. Experience building production-grade machine learning deployments on AWS, Azure, or GCP Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike Passion for collaboration, life-long learning, and driving business value through AI [Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets Willing to travel once every 4-8 weeks to see customers (as needed) About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and",
-   "posted": "2026-12-01",
+   "posted": "2026-12-04",
    "source": "Greenhouse",
    "id": "1e548b245911",
    "role": "ML & AI",
    "city": "Munich",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "AI Forward Deployed Engineer - Netherlands",
@@ -5244,13 +5581,13 @@
    "location_raw": "Amsterdam, Netherlands",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002",
    "description": "AI Engineer - FDE (Forward Deployed Engineer) Req ID: CSQ427R334 Location: Location: Amsterdam, Netherlands - Candidates to be based in the Netherlands region only (no remote working available from any other country) Mission The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly. Reporting to: Senior Manager - AI FDE, EMEA The impact you will have: Develop cutting-edge GenAI solutions, incorporating the latest techniques from Databricks AI research to solve customer problems Own production rollouts of consumer and internally facing GenAI applications Serve as a trusted technical advisor to customers across a variety of domains Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap What we look for: Min 4 years' experience Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy Expertise in deploying production-grade GenAI applications, including evaluation and optimisations Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc. Experience building production-grade machine learning deployments on AWS, Azure, or GCP Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike Passion for collaboration, life-long learning, and driving business value through AI [Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets Willing to travel once every 4-8 weeks to see customers (as needed) About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around th",
-   "posted": "2026-12-01",
+   "posted": "2026-12-04",
    "source": "Greenhouse",
    "id": "cf3e7bff1fd6",
    "role": "ML & AI",
    "city": "Amsterdam",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "AI Forward Deployed Engineer - Sweden",
@@ -5258,13 +5595,13 @@
    "location_raw": "Stockholm, Sweden",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002",
    "description": "AI Engineer - FDE (Forward Deployed Engineer) Req ID: CSQ427R334 We welcome remote applicants located near our offices. Preferred locations: Stockholm, Sweden. Remote location for candidates to be based in the Sweden region only (not remote from any other country) Mission The AI Forward Deployed Engineering (AI FDE) team is a highly specialised customer-facing AI team at Databricks. We deliver professional services engagements to help our customers build and productionize first-of-its-kind AI applications. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations, as well as support internal subject matter expert (SME) teams. We view our team as an ensemble: we look for individuals with strong, unique specialisations to improve the overall strength of the team. This team is the right fit for you if you love working with customers, teammates, and fueling your curiosity for the latest trends in GenAI, LLMOps, and ML more broadly. Reporting to: Senior Manager - AI FDE, EMEA The impact you will have: Develop cutting-edge GenAI solutions, incorporating the latest techniques from Databricks AI research to solve customer problems Own production rollouts of consumer and internally facing GenAI applications Serve as a trusted technical advisor to customers across a variety of domains Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap What we look for: Min 4 years' experience Experience building GenAI applications, including RAG, multi-agent systems, Text2SQL, fine-tuning, etc., with tools such as HuggingFace, LangChain, and DSPy Expertise in deploying production-grade GenAI applications, including evaluation and optimisations Extensive years of hands-on industry data science experience, leveraging common machine learning and data science tools, i.e. pandas, scikit-learn, PyTorch, etc. Experience building production-grade machine learning deployments on AWS, Azure, or GCP Graduate degree in a quantitative discipline (Computer Science, Engineering, Statistics, Operations Research, etc.) or equivalent practical experience Experience communicating and/or teaching technical concepts to non-technical and technical audiences alike Passion for collaboration, life-long learning, and driving business value through AI [Preferred] Experience using the Databricks Intelligence Platform and Apache Spark™ to process large-scale distributed datasets Willing to travel once every 4-8 weeks to see customers (as needed) About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquart",
-   "posted": "2026-12-01",
+   "posted": "2026-12-04",
    "source": "Greenhouse",
    "id": "edeccd387f19",
    "role": "ML & AI",
    "city": "Stockholm",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Software Engineer - Platform Engineering",
@@ -5295,7 +5632,7 @@
    "role": "Backend",
    "city": "Other",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "IT Support Executive",
@@ -5440,7 +5777,7 @@
    "role": "Sales & Marketing",
    "city": "Pune",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "IN-Intern/Trainee",
@@ -5553,7 +5890,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Recruitment Intern",
@@ -5766,7 +6103,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Sales Executive – Fresher",
@@ -5783,7 +6120,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fresher software developer",
@@ -5799,7 +6136,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "QA Engineer - Fresher",
@@ -5850,7 +6187,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "ADMISSION COUNSELOR-FRESHERS",
@@ -5885,7 +6222,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "FRESHER OPHTHALMOLOGIST / PHACO SURGEON",
@@ -5903,7 +6240,7 @@
    "city": "Kolkata",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Business Development Associate (Freshers)",
@@ -5919,7 +6256,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "BA / B.Com Freshers",
@@ -5951,7 +6288,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Social Media Executive (Fresher)",
@@ -6036,7 +6373,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Customer Service Representative (Freshers)",
@@ -6101,7 +6438,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Media Relations & Communications Associate –Fresher",
@@ -6117,7 +6454,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Robotic Operator (G-Gaiter) – Fresher",
@@ -6188,7 +6525,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Customer Support Freshers - Bangalore - Tamil",
@@ -6205,7 +6542,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Python & Next.js Developer (Freshers)",
@@ -6238,7 +6575,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fresher Orthopedics for Fellowship or Associates For Pathankot",
@@ -6254,7 +6591,7 @@
    "city": "Pathankot",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Java Fresher-walkin - TEST 2",
@@ -6288,7 +6625,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fresher Jobs - Field Service Engineer | Pan India",
@@ -6390,7 +6727,7 @@
    "city": "Navi Mumbai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Data Processing Specialist (Freshers Welcome) — Ahmedabad",
@@ -6424,7 +6761,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Fresher chat support assistant with good english",
@@ -6473,7 +6810,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Marketing & Business Development Executive – Fresher (IT Services)",
@@ -6556,7 +6893,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "\"Fresher Opportunity – Contract-to-Hire | Get Paid & Gain Corporate Experience\"",
@@ -6791,7 +7128,7 @@
    "city": "Goa",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Marketing Apprentice / Intern",
@@ -6807,7 +7144,7 @@
    "city": "Goa",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Internships",
@@ -6823,7 +7160,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Internship",
@@ -6840,7 +7177,7 @@
    "city": "Noida",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -6871,7 +7208,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "IS Intern",
@@ -6970,7 +7307,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Apprentice",
@@ -7005,7 +7342,7 @@
    "city": "Gurgaon",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern",
@@ -7039,7 +7376,7 @@
    "city": "Pune",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Accountant Intern",
@@ -7075,7 +7412,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "SDET Internship",
@@ -7176,7 +7513,7 @@
    "city": "Kochi",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Product Intern",
@@ -7262,7 +7599,7 @@
    "city": "Chennai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Copywriting Intern",
@@ -7280,7 +7617,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "SEO Intern",
@@ -7382,7 +7719,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern:Intern:Talent Aquisition:Noida",
@@ -7500,7 +7837,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Internship - Sales",
@@ -7531,7 +7868,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Internship- Structures",
@@ -7548,7 +7885,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Accounts Intern",
@@ -7581,7 +7918,7 @@
    "city": "Mumbai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Marketing Internship",
@@ -8462,18 +8799,17 @@
    "title": "Graduate Engineer Trainee",
    "company": "Xylem",
    "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5953167104?utm_medium=api&utm_source=80afbcb1",
-   "description": "Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectations through innovative and sustainable solutions. Job Summary: The Entry Engi…",
-   "posted": "2026-11-04",
+   "url": "https://www.adzuna.in/details/5955406818?utm_medium=api&utm_source=80afbcb1",
+   "description": "Hybrid Chennai 10th Floor Full time R51298 Xylem is a Fortune 500 global water solutions company dedicated to advancing sustainable impact and empowering the people who make water work every day. As a leading water technology company with 23,000 employees operating in over 150 countries, Xylem is at the forefront of addressing the world's most critical water challenges. We invite passionate individuals to join our team, dedicated to exceeding customer expectations through innovative and sustain…",
+   "posted": "2026-11-06",
    "source": "Adzuna",
-   "type": "full time",
    "category": "Graduate Jobs",
    "id": "298efe47e943",
    "role": "Other",
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Engineer Trainee",
@@ -8541,7 +8877,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Engineer Trainee – Warehouse",
@@ -8558,7 +8894,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Engineer Trainee (Operations & Support)",
@@ -8592,7 +8928,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Engineer Trainee (GET) - Mechanical",
@@ -8642,7 +8978,7 @@
    "city": "Navi Mumbai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Mechanical Engineer",
@@ -8659,7 +8995,7 @@
    "city": "Navi Mumbai",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Detailing Engineer - Hyderabad",
@@ -8725,7 +9061,7 @@
    "role": "ML & AI",
    "city": "Bengaluru",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "TPM Coordinator- Mechanical",
@@ -8797,9 +9133,9 @@
    "title": "Field Engineer III",
    "company": "Worley",
    "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5957218287?utm_medium=api&utm_source=80afbcb1",
-   "description": "About You To be considered for this role it is envisaged you will possess the following attributes: Knowledge of quality control, safe ways of working, resource requirement, sequence of activities, and supervision of construction activities for the respective discipline. Aware of the requirements of various applicable standards (Indian Standards, ASME etc.) for the respective discipline. Minimum 7 years of experience for Graduate Engineers/10 years of experience for Diploma Engineers. Experienc…",
-   "posted": "2026-11-07",
+   "url": "https://www.adzuna.in/details/5989799041?utm_medium=api&utm_source=80afbcb1",
+   "description": "About You To be considered for this role it is envisaged you will possess the following attributes: Industry Specific Experience\\: Minimum 7 years of experience for Graduate Engineers/10 years of experience for Diploma Engineers. Experience of working in Oil & Gas Sector and Chemicals. Education – Qualifications, Accreditation, Training\\: Graduate in Engineering/Diploma in Engineering in respective discipline. Moving forward together We want our people to be energized and empowered to drive sus…",
+   "posted": "2026-12-04",
    "source": "Adzuna",
    "type": "full time",
    "category": "Engineering Jobs",
@@ -8808,7 +9144,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Junior Proposals Specialist",
@@ -8889,7 +9225,7 @@
    "role": "DevOps",
    "city": "Other",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "TL BOCAD Draftsman | Power Transmission | Tardeo, Mumbai",
@@ -9006,7 +9342,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Should Cost Engineer",
@@ -9029,18 +9365,18 @@
    "title": "Inside Sales Representative",
    "company": "CADOpt Technologies Private Limited",
    "location_raw": "Banaswadi, Bangalore",
-   "url": "https://www.adzuna.in/details/5952791940?utm_medium=api&utm_source=80afbcb1",
+   "url": "https://www.adzuna.in/details/5987275034?utm_medium=api&utm_source=80afbcb1",
    "description": "Job Summary We are looking for an enthusiastic Inside Sales Representative (Fresher) to identify potential customers, qualify sales leads, and generate business opportunities for our CAD/CAM engineering software solutions. Key Responsibilities Identify and generate potential leads through calls, emails, LinkedIn, and other channels. Connect with prospective customers in the CAD/CAM/CAE industry. Understand customer requirements and qualify leads based on business needs. Introduce CAD/CAM softwa…",
-   "posted": "2026-11-04",
+   "posted": "2026-12-03",
    "source": "Adzuna",
-   "salary": "Rs 500,000 a year",
+   "type": "full time",
    "category": "Sales Jobs",
    "id": "57f16b24207d",
    "role": "Sales & Marketing",
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Engineer Quality LMTG",
@@ -9057,7 +9393,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "TENDER EXECUTIVE",
@@ -9206,7 +9542,7 @@
    "city": "Hyderabad",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "GTM & Strategy, Model API",
@@ -9238,7 +9574,7 @@
    "city": "Dehradun",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Intern:Intern:Talent Aquisition:bengaluru",
@@ -9355,7 +9691,7 @@
    "city": "Goa",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate Engineer Trainee",
@@ -9372,7 +9708,7 @@
    "city": "Bangalore",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Graduate - Subsurface – Petroleum Engineering (PE) - Pune",
@@ -9423,7 +9759,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   {
    "title": "Advait Lok - EHS Engineer",
@@ -9441,7 +9777,7 @@
    "city": "Other",
    "by": "llm",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   }
  ]
 }
