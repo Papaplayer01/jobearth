@@ -306,5 +306,16 @@
   "posts": 24,
   "cost_usd": 0.0,
   "equivalent_haiku_cost_usd": 0.000705
+ },
+ {
+  "date": "2026-12-13",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "calls": 2,
+  "in": 2541,
+  "out": 678,
+  "posts": 23,
+  "cost_usd": 0.0,
+  "equivalent_haiku_cost_usd": 0.000593
  }
 ]
